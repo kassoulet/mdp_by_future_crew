@@ -1,5 +1,13 @@
 # MDP — MusicDiscPlayer, JavaScript port
 
+<!-- screenshots -->
+<p align="center">
+<a href="https://kassoulet.github.io/mdp_by_future_crew/"><img src="figures/screenshots/1.webp" width="24%" alt="Screenshot 1"></a>
+</p>
+
+Picture of the web port (the disc Journey 1). [Play it in the browser](https://kassoulet.github.io/mdp_by_future_crew/).
+<!-- /screenshots -->
+
 A pixel-exact browser recreation of **MDP.EXE**, the S3M/MOD player and music-disk engine by
 **Future Crew** (1993). One site, a launcher to pick the disc, then the original menu and playing screen
 at the original 640x480.
