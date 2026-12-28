@@ -1,4 +1,4 @@
-# MDP analysis (work in progress)
+# MDP analysis
 
 ## What is in mdp/
 - `journey1`, `journey2`: same `MDP.EXE` v1.0 (LZEXE 0.91, md5 5abb86fd…), different `MDP.MDI`/modules.
